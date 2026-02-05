@@ -1,0 +1,14 @@
+LaunchTargetManager/configs/Sukeneko2Sagawa=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB
+LaunchTargetManager/configs/Sukeneko2Sagawa\ (1)=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB
+LaunchTargetManager/configs/SukenekoConverter2=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u30ED\u30FC\u30AB\u30EB/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u30ED\u30FC\u30AB\u30EB/name=\u30ED\u30FC\u30AB\u30EB
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u30ED\u30FC\u30AB\u30EB/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa (1),org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa\ (1)/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa\ (1)/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB
+org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Sukeneko2Sagawa/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB
+org.eclipse.launchbar.core.descriptorType.default\:SukenekoConverter2/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:SukenekoConverter2/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:\u30ED\u30FC\u30AB\u30EB

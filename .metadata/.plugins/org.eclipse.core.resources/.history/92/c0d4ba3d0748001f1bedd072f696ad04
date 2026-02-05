@@ -1,0 +1,75 @@
+
+import com.orangesignal.csv.annotation.CsvColumn;
+import com.orangesignal.csv.annotation.CsvEntity;
+
+@CsvEntity(header = false)
+
+public class Kuradashi extends Malls {
+
+	/*
+	 出荷ID,商品名,配送先_お名前(姓),配送先_お名前(名),配送先_郵便番号,配送先_都道府県(名称),配送先_住所1,
+	 配送先_住所2,配送先_TEL,ご依頼主電話番号,ご依頼主郵便番号,ご依頼主住所,ご依頼主住所,ご依頼主,お名前(姓),
+	 お名前(名),セット数,配送ID,問い合わせ番号,発送日
+	 */
+
+	@CsvColumn(position = 0)
+    public String 出荷ID;
+
+    @CsvColumn(position = 1)
+    public String 商品名;
+
+    @CsvColumn(position = 2)
+    public String	配送先_お名前姓;
+
+    @CsvColumn(position = 3)
+    public String 配送先_お名前名;
+
+    @CsvColumn(position = 4)
+    public String 配送先_郵便番号;
+
+    @CsvColumn(position = 5)
+    public String 配送先_都道府県名称;
+
+    @CsvColumn(position = 6)
+    public String 配送先_住所1;
+
+    @CsvColumn(position = 7)
+    public String 配送先_住所2;
+
+    @CsvColumn(position = 8)
+    public String 配送先_TEL;
+
+    @CsvColumn(position = 9)
+    public String ご依頼主電話番号;
+
+    @CsvColumn(position = 10)
+    public String ご依頼主郵便番号;
+
+    @CsvColumn(position = 11)
+    public String ご依頼主住所1;
+
+    @CsvColumn(position = 12)
+    public String ご依頼主住所2;
+
+    @CsvColumn(position = 13)
+    public String ご依頼主;
+
+    @CsvColumn(position = 14)
+    public String お名前姓;
+
+    @CsvColumn(position = 15)
+    public String お名前名;
+
+    @CsvColumn(position = 16)
+    public String セット数;
+
+    @CsvColumn(position = 17)
+    public String 配送ID;
+
+    @CsvColumn(position = 18)
+    public String 問い合わせ番号;
+
+    @CsvColumn(position = 19)
+    public String 発送日;
+
+}

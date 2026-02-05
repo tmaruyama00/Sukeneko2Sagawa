@@ -1,0 +1,8 @@
+INDEX VERSION 1.134+C:\Users\maruyama\Documents\Work\workspace\Sukeneko2Sagawa\.metadata\.plugins\org.eclipse.jdt.core
+2344074490.index
+3079479638.index
+1865797976.index
+1654925361.index
+1831461526.index
+2555854766.index
+3721861684.index

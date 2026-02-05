@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workingSetManager>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1594020080073_0" label="Java Main Sources" name="Java Main Sources">
+<item elementID="=SukenekoConverter2/src\/main\/java" factoryID="org.eclipse.jdt.ui.PersistableJavaElementFactory"/>
+<item elementID="=SukenekoConverter2/src\/main\/resources" factoryID="org.eclipse.jdt.ui.PersistableJavaElementFactory"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1594020080142_1" label="Java Test Sources" name="Java Test Sources">
+<item elementID="=SukenekoConverter2/src\/test\/java" factoryID="org.eclipse.jdt.ui.PersistableJavaElementFactory"/>
+<item elementID="=SukenekoConverter2/src\/test\/resources" factoryID="org.eclipse.jdt.ui.PersistableJavaElementFactory"/>
+</workingSet>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1594020086355_2" label="ウィンドウ・ワーキング・セット" name="Aggregate for window 1594020086355"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1594343264877_3" label="ウィンドウ・ワーキング・セット" name="Aggregate for window 1594343264877"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1594621237966_4" label="ウィンドウ・ワーキング・セット" name="Aggregate for window 1594621237966"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1638174614714_5" label="ウィンドウ・ワーキング・セット" name="Aggregate for window 1638174614714"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1686206371852_6" label="ウィンドウ・ワーキング・セット" name="Aggregate for window 1686206371852"/>
+</workingSetManager>
